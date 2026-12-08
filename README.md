@@ -14,16 +14,17 @@
 
 ## 📌 自动生成区
 
-> 更新时间：2026-12-07 17:53:29（北京时间）· 由 GitHub Actions 每天 09:15 / 17:15 自动抓取，无需人工维护
+> 更新时间：2026-12-08 19:53:57（北京时间）· 由 GitHub Actions 每天 09:15 / 17:15 自动抓取，无需人工维护
 
 ### 📰 博客最新（[v2yy.com](https://v2yy.com)）
 
+- [GitHub 热门项目 2026-12-07：本地推理与 Agent 技能占今日榜](https://v2yy.com/archives/2026-12-07)
 - [GitHub 热门项目 2026-12-06：日榜 14 项去重后取 5 个新入选](https://v2yy.com/archives/2026-12-06)
 - [GitHub 热门项目 2026-12-05：日榜 11 项去重后取 8 个，这一期没有补位项](https://v2yy.com/archives/2026-12-05)
-- [GitHub 热门项目 2026-12-04：日榜 16 项全是旧面孔，这一期从周榜和 Search 补了 8 个](https://v2yy.com/archives/2026-12-04)
 
 ### 🔧 开源项目精选
 
-- （GitHub API 暂时不可用）
+- **[plugin-psn](https://github.com/v2yy/plugin-psn)** ⭐0
+- **[hardware-monitor](https://github.com/v2yy/hardware-monitor)** ⭐0 · Windows hardware monitoring tool with CPU/GPU temperature, usage, Core Temp Shared Memory support, structured dashboard and sensor details.
 
 ---end---
