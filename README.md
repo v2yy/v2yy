@@ -14,13 +14,13 @@
 
 ## 📌 自动生成区
 
-> 更新时间：2026-12-22 15:35:35（北京时间）· 由 GitHub Actions 每天 09:15 / 17:15 自动抓取，无需人工维护
+> 更新时间：2026-12-23 00:52:25（北京时间）· 由 GitHub Actions 每天 09:15 / 17:15 自动抓取，无需人工维护
 
 ### 📰 博客最新（[v2yy.com](https://v2yy.com)）
 
+- [GitHub 热门项目｜2026-12-22 期：NVIDIA 开源 LLM 漏洞扫描器 garak 领衔，ECC 与 Vibe-Trading 登榜](https://v2yy.com/archives/2026-12-22)
 - [GitHub 热门项目｜2026-12-21 期：Google 开源 3D 人体模型 GNM 领衔，Cinetic 与 VoiceStudio 登榜](https://v2yy.com/archives/2026-12-21)
 - [GitHub 热门项目｜2026-12-18 期：开源桌面代理 Freefall 领衔，Gemini Skills 与 openpilot 登榜](https://v2yy.com/archives/2026-12-18)
-- [GitHub 热门项目｜2026-12-17 期：Rust 重写 Teams，开源 C# IDE 与 Agent 工具登榜](https://v2yy.com/archives/2026-12-17)
 
 ### 🔧 开源项目精选
 
