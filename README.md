@@ -14,13 +14,13 @@
 
 ## 📌 自动生成区
 
-> 更新时间：2026-12-29 16:23:06（北京时间）· 由 GitHub Actions 每天 09:15 / 17:15 自动抓取，无需人工维护
+> 更新时间：2026-12-30 01:19:25（北京时间）· 由 GitHub Actions 每天 09:15 / 17:15 自动抓取，无需人工维护
 
 ### 📰 博客最新（[v2yy.com](https://v2yy.com)）
 
+- [GitHub 热门项目｜2026-12-29 期：Agent WeChat 与 Moltskin Browser 登榜，Rattle 与 Alma 补位](https://v2yy.com/archives/2026-12-29)
 - [GitHub 热门项目｜2026-12-28 期：Everything 与 Whisper 领衔，Bob 与 Smooth 补位](https://v2yy.com/archives/2026-12-28)
 - [GitHub 热门项目｜2026-12-25 期：DSH Go 与 Sculta 领衔，Gemini DemoLab 与 Echo Dot Assist 登榜](https://v2yy.com/archives/2026-12-25)
-- [GitHub 热门项目｜2026-12-24 期：Reverse API Engineer 与 RuView 领衔，iDroid 与 MFlashKV 登榜](https://v2yy.com/archives/2026-12-24)
 
 ### 🔧 开源项目精选
 
